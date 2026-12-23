@@ -19,7 +19,7 @@ dependencies = [
     "grpcio==1.74.0",
     "protobuf==5.29.5",
     "six==1.17.0",
-    "pytest==8.4.2",
+    "pytest==9.0.3",
     "tqdm==4.67.1",
     "matplotlib==3.10.9",
     "pyaedt==0.28.0",
